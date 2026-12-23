@@ -77,3 +77,5 @@ Seed 5678, 10.000 entri, batch 1.000, RSA-PSS. ID konfigurasi: `6b3d81af`.
 - Perubahan yang hanya mengenai field `hmac` tidak terlihat oleh verifikator public key.
 - Kunci HMAC diturunkan dari seed agar eksperimen dapat diulang. Ini tidak aman untuk pemakaian nyata.
 - Private key dibuat di memori dan tidak disimpan.
+
+Referensi : Panduan Project Keamanan dan Integritas Data Semester Gasal 2026/2027
